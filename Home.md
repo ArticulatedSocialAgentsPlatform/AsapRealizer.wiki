@@ -1,12 +1,3 @@
-
-Try pandoc!
-
-pandoc --from mediawiki --to markdown_github
-
-  from
-
-to
-
 The Articulated Social Agents Platform
 ======================================
 
@@ -44,10 +35,10 @@ Behavior Planning:
 
 Computer Animation and Rendering:
 
-`* HmiRenderEnviroment: A Java-based render and animation environment`
-`* HmiPhysics: The Java-based physical simulation framework, aimed at skeleton animation for virtual humans`
-`* HmiAnimation: the animationframework used (by default) in AsapRealizer`
-`* OgreRenderEnvironment: the Ogre render environment use`
+* HmiRenderEnviroment: A Java-based render and animation environment
+* HmiPhysics: The Java-based physical simulation framework, aimed at skeleton animation for virtual humans
+* HmiAnimation: the animationframework used (by default) in AsapRealizer
+* OgreRenderEnvironment: the Ogre render environment use
 
   [Sociable Agents group]: http://www.techfak.uni-bielefeld.de/ags/soa/ "wikilink"
   [Human Media Interaction group]: http://hmi.ewi.utwente.nl/ "wikilink"
