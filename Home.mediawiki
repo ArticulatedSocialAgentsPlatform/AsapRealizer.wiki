@@ -36,7 +36,7 @@ Computer Animation and Rendering:
 *[[HmiPhysics]]: The Java-based physical simulation framework, aimed at skeleton animation for virtual humans
 *[[HmiAnimation]]: the animationframework used (by default) in [[AsapRealizer]]
 *[[OgreRenderEnvironment]]: the Ogre render environment used to steer e.g. Billie
-*[https://github.com/herwinvw/{{{{31}}}}/|{{{{32}}}}]: Importers and other tools for e.g. mocap in the Autodesk FBX format
+*[https://github.com/herwinvw/AsapFbxTools/|AsapFbxTools]: Importers and other tools for e.g. mocap in the Autodesk FBX format
 
 === Preliminaries ===
 *[[RecommendedSystemSetup]]
@@ -45,3 +45,10 @@ Computer Animation and Rendering:
 === Support ===
 *[[ImproveDocumentation]] -- ''Your support in improving the documentation is highly appreciated''
 *[[ReportBugs]] -- ''report bugs and request features using tickets''
+
+
+[[[[ViewTopic]]()]]
+
+
+
+{{TracNotice|{{PAGENAME}}}}
