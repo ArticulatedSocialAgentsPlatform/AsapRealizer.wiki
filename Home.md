@@ -31,7 +31,7 @@ Behavior Realization:
 
 Behavior Planning:
 
-`* `[`Flipper`]`: A simple but powerful library for specifying dialogue rules for dialogue systems, that uses XML-templates to describe the preconditions, effects and BML behaviors of these rules.`
+* [Flipper]: A simple but powerful library for specifying dialogue rules for dialogue systems, that uses XML-templates to describe the preconditions, effects and BML behaviors of these rules.
 
 Computer Animation and Rendering:
 
