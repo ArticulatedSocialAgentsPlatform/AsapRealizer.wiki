@@ -46,7 +46,7 @@ Behavior Planning:
 
 Computer Animation and Rendering:
 
--   HmiRenderEnviroment: A Java-based render and animation environment
+-   [HmiRenderEnviroment]: A Java-based render and animation environment
 -   HmiPhysics: The Java-based physical simulation framework, aimed at skeleton animation for virtual humans
 -   HmiAnimation: the animationframework used (by default) in AsapRealizer
 -   OgreRenderEnvironment: the Ogre render environment used to steer e.g. Billie
@@ -63,7 +63,3 @@ Computer Animation and Rendering:
   [5]: https://github.com/saiba/OpenBMLParser/wiki%7COpenBMLParser
   [BML 1.0]: http://www.mindmakers.org/projects/bml-1-0/wiki/Wiki "wikilink"
   [6]: http://sourceforge.net/p/hmiflipper/%7CFlipper
-
-pandoc 1.16.0.2
-
-© 2013–2015 John MacFarlane
