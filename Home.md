@@ -1,12 +1,3 @@
-
-Try pandoc!
-
-pandoc --from mediawiki --to markdown_github
-
-  from
-
-to
-
 The Articulated Social Agents Platform
 --------------------------------------
 
