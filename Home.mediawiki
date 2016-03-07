@@ -18,7 +18,7 @@ src="http://www.youtube.com/embed/2ySVuE_Lwl4">
 
 === Provided components ===
 General:
-*[[[[BuildSystem]]|[[HmiBuild]]]]: The build system jointly developed by HMI and SOA
+*[[BuildSystem|HmiBuild]]: The build system jointly developed by HMI and SOA
 *[[SoaScript]]: The package/build tool of AG SOA
 *[[Ipaaca]]: Middleware that implements David Schlangen's Incremental Unit architecture in a distributed fashion (over different computers and programming languages)
 *[[ContinuousIntegration]]: Continuous integration and daily builds
@@ -45,10 +45,3 @@ Computer Animation and Rendering:
 === Support ===
 *[[ImproveDocumentation]] -- ''Your support in improving the documentation is highly appreciated''
 *[[ReportBugs]] -- ''report bugs and request features using tickets''
-
-
-[[[[ViewTopic]]()]]
-
-
-
-{{TracNotice|{{PAGENAME}}}}
