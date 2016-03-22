@@ -7,4 +7,4 @@ AsapRealizer is a [BML 1.0](http://www.mindmakers.org/projects/bml-1-0/) complia
 H. van Welbergen, R. Yaghoubzadeh and S. Kopp, *AsapRealizer 2.0: The Next Steps in Fluent Behavior Realization for ECAs* (2014) in: Intelligent Virtual Agents, 14th International Conference 
 
 ### Getting Started:
-* [QuickStart]
+* [QuickStart](https://github.com/ArticulatedSocialAgentsPlatform/AsapRealizer/wiki/QuickStart)
