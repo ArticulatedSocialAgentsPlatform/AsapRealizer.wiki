@@ -1,4 +1,4 @@
-AsapRealizer - A BML Realizer for incremental, fluent, multimodal interaction with a virtual human or robot
+A BML Realizer for incremental, fluent, multimodal interaction with a virtual human or robot
 --------------------------------------
 
 AsapRealizer is a novel realizer, jointly developed by the [Social Cognitive Systems group](https://www.techfak.uni-bielefeld.de/ags/soa/) in Bielefeld and the [Human Media Interaction group](http://hmi.ewi.utwente.nl/) in Twente. It is a fusion of our state of the art behavior realizers ACE and Elckerlyc.
